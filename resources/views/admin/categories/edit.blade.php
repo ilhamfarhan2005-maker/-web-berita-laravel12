@@ -1,0 +1,2 @@
+@extends('admin.layouts.app')
+@section('content')<h1 class="h3">Edit Kategori</h1><div class="card"><div class="card-body"><form method="POST" action="{{ route('categories.update',$category) }}">@csrf @method('PUT')<label class="form-label">Nama Kategori</label><input class="form-control mb-3" name="name" value="{{ old('name',$category->name) }}" required><button class="btn btn-primary">Update</button></form></div></div>@endsection
